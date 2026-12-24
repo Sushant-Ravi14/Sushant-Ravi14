@@ -1,122 +1,131 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:FF2E9A,50:A742FF,100:00F0FF&text=SUSHANT%20RAVI&fontColor=0D1117&fontSize=60&fontAlignY=38&animation=twinkling&desc=full-stack%20dev%20//%20mern%20//%20breaks%20things%20then%20fixes%20them&descAlignY=58&descAlign=50&descColor=0D1117"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=Sushant%20Ravi&fontSize=50&fontAlignY=35&animation=fadeIn&desc=Full%20Stack%20Developer%20|%20MERN%20Stack%20|%20Problem%20Solver&descAlignY=55&descAlign=50"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=900&color=00F0FF&center=true&vCenter=true&width=700&lines=%3E+sudo+rm+-rf+bugs%2F;%3E+npm+run+build+--+-prod;%3E+git+commit+-m+%22it+works+now%22;%3E+status%3A+still+debugging+at+3am"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+I'm+Sushant+Ravi;MERN+Stack+Developer;Building+Projects+Everyday;Backend+%26+System+Design+Enthusiast"/>
 
-<br>
+<br><br><br>
 
-<img src="https://img.shields.io/badge/STATUS-SHIPPING%20CODE-FF2E9A?style=for-the-badge&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/STACK-MERN-00F0FF?style=for-the-badge&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/LOCATION-GUJARAT%2C%20IN-A742FF?style=for-the-badge&labelColor=0D1117"/>
-<img src="https://komarev.com/ghpvc/?username=Sushant-Ravi14&label=PROFILE+HITS&color=FCEE09&style=for-the-badge&labelColor=0D1117"/>
+<img src="https://komarev.com/ghpvc/?username=Sushant-Ravi14&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
 
 </div>
 
-<br>
+---
 
-```ansi
-┌──────────────────────────────────────────────────────────┐
-│  whoami                                                   │
-│  > Sushant Ravi — B.E. Computer Engineering                │
-│  > Swaminarayan University, Gujarat                        │
-│  > Aspiring MERN Stack Developer                            │
-│  > Obsessed with backend systems + system design             │
-│  > Currently: breaking prod in dev, fixing it before you notice │
-└──────────────────────────────────────────────────────────┘
-```
+# 👨‍💻 About Me
 
-<br>
+<table style="border: none;">
+<tr>
+<td width="55%" style="border: none;">
 
-<div align="center">
+🎓 **Pursuing Bachelor of Engineering in Computer Engineering**
 
-## ⚡ TECH ARSENAL
+🏫 **Swaminarayan University, Gujarat**
 
-<img src="https://img.shields.io/badge/HTML5-FF2E9A?style=for-the-badge&logo=html5&logoColor=white&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/CSS3-FF2E9A?style=for-the-badge&logo=css3&logoColor=white&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/JavaScript-FCEE09?style=for-the-badge&logo=javascript&logoColor=black&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/React-00F0FF?style=for-the-badge&logo=react&logoColor=black&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/TailwindCSS-00F0FF?style=for-the-badge&logo=tailwindcss&logoColor=black&labelColor=0D1117"/>
+💻 **Aspiring Full Stack Developer specializing in MERN**
 
-<img src="https://img.shields.io/badge/Node.js-A742FF?style=for-the-badge&logo=node.js&logoColor=white&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/Express-A742FF?style=for-the-badge&logo=express&logoColor=white&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/MongoDB-A742FF?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/MySQL-A742FF?style=for-the-badge&logo=mysql&logoColor=white&labelColor=0D1117"/>
+⚡ Passionate about **Backend Systems & Scalable Applications**
 
-<img src="https://img.shields.io/badge/C-00F0FF?style=for-the-badge&logo=c&logoColor=black&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/C++-00F0FF?style=for-the-badge&logo=cplusplus&logoColor=black&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/Python-FCEE09?style=for-the-badge&logo=python&logoColor=black&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/Git-FF2E9A?style=for-the-badge&logo=git&logoColor=white&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/Postman-FF2E9A?style=for-the-badge&logo=postman&logoColor=white&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/Vercel-00F0FF?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0D1117"/>
+🚀 Interested in **System Design & Performance Optimization**
 
-</div>
+🧠 Strong in **Data Structures & Algorithms**
 
-<br>
+🤝 Love collaborating on **innovative & open-source projects**
 
-<div align="center">
+</td>
 
-## 📊 THE RECEIPTS
+<td width="45%" style="border: none;">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Sushant-Ravi14&show_icons=true&bg_color=0D1117&title_color=FF2E9A&icon_color=00F0FF&text_color=FFFFFF&border_color=A742FF&hide_border=false&count_private=true"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sushant-Ravi14&layout=compact&bg_color=0D1117&title_color=FF2E9A&text_color=FFFFFF&border_color=A742FF&hide_border=false"/>
+<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="100%"/>
 
-<img src="https://streak-stats.demolab.com?user=Sushant-Ravi14&background=0D1117&border=A742FF&ring=FF2E9A&fire=FCEE09&currStreakLabel=00F0FF&sideLabels=FFFFFF&dates=777777&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+</td>
+</tr>
+</table>
 
-</div>
+---
 
-<br>
+# 📫 Connect With Me
 
-<div align="center">
+<p align="center">
 
-## 🏆 TROPHY CABINET
+<a href="mailto:sushant.ravi.cg@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Sushant-Ravi14&theme=radical&no-frame=true&row=1&column=6&margin-w=8"/>
+<a href="https://portfolio-sushant-ravi.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white"/>
+</a>
 
-</div>
+</p>
 
-<br>
+---
 
-<div align="center">
+# 🚀 Tech Stack
 
-## 🐍 THE SNAKE THAT EATS MY COMMITS
+<div align="left">
+  
+### Frontend
 
-<img src="https://raw.githubusercontent.com/Sushant-Ravi14/Sushant-Ravi14/output/github-contribution-grid-snake.svg"/>
+<img align="left" src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark"/>
 
-<sub>⚠️ this needs a GitHub Action in your profile repo — see <code>snake.yml</code> below, it generates this file automatically every day</sub>
+<br><br>
+
+### Backend & Database
+
+<img align="left" src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark"/>
+
+<br><br>
+
+### Languages & Tools
+
+<img align="left" src="https://skillicons.dev/icons?i=c,cpp,python,git,github,figma,postman,npm,vercel,netlify&theme=dark"/>
 
 </div>
 
-<br>
+<br><br>
+---
+
+# 🔥 GitHub Streak
 
 <div align="center">
 
-## 💻 LEETCODE BODY COUNT
+<img src="https://streak-stats.demolab.com?user=Sushant-Ravi14&theme=tokyonight"/>
+
+</div>
+
+---
+
+# 📊 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sushant-Ravi14&theme=tokyo-night"/>
+
+</div>
+
+---
+
+# 💻 LeetCode Stats
+
+<div align="center">
 
 <img src="https://leetcard.jacoblin.cool/Sushant-Ravi?theme=dark&font=baloo&ext=heatmap"/>
 
 </div>
 
-<br>
+---
+
 
 <div align="center">
 
-## 📡 PING ME
-
-<a href="mailto:sushant.ravi.cg@gmail.com">
-<img src="https://img.shields.io/badge/GMAIL-FF2E9A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117"/>
-</a>
-<a href="https://portfolio-sushant-ravi.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-00F0FF?style=for-the-badge&logo=firefox&logoColor=black&labelColor=0D1117"/>
-</a>
-<a href="https://github.com/Sushant-Ravi14">
-<img src="https://img.shields.io/badge/GITHUB-A742FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117"/>
-</a>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/if%20it%20compiles%2C%20ship%20it-FCEE09?style=for-the-badge&labelColor=0D1117"/>
+Code. Learn. Build. Repeat. 
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:00F0FF,50:A742FF,100:FF2E9A&section=footer"/>
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=gradient&section=footer"/>
+
+</div>
