@@ -98,9 +98,9 @@
 # 📊 Contribution Graph
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sushant-Ravi14&theme=tokyo-night"/>
-
+<a href="https://github.com/Sushant-Ravi14">
+  <img width="700" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sushant-Ravi14&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" alt="Sushant Ravi's GitHub contribution activity graph"/>
+</a>
 </div>
 
 ---
